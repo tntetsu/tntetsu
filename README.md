@@ -15,7 +15,14 @@ Everything runs in the browser; nothing to install.
 | Go | [GoVisualizer](https://tntetsu.github.io/GoVisualizer/) | [tntetsu/GoVisualizer](https://github.com/tntetsu/GoVisualizer) |
 | Rust | [RsVisualizer](https://tntetsu.github.io/RsVisualizer/) | — |
 
-The JavaScript engine behind JSVisualizer is [tntetsu/JSInterpreter](https://github.com/tntetsu/JSInterpreter).
+## Interpreters
+
+The interpreter inside a Visualizer, usable on its own: run a program from the command line,
+or embed it in your own app and get the execution trace, step by step.
+
+| Language | Try it | Source |
+|---|---|---|
+| JavaScript | [JSInterpreter](https://tntetsu.github.io/JSInterpreter/) | [tntetsu/JSInterpreter](https://github.com/tntetsu/JSInterpreter) |
 
 ## Articles
 
@@ -35,3 +42,7 @@ All articles: [dev.to/tntetsu](https://dev.to/tntetsu) · [qiita.com/tntetsu](ht
 （変数・制御フロー・コールスタック・式の評価・ヒートマップ・置換・配列・実行トレース・
 呼び出しツリー・ライフタイム・メモリ・オブジェクト）で見られます。ブラウザだけで動き、
 インストールは要りません。言語ごとのリンクは上の表を見てください。
+
+Visualizer の中で動いているインタープリターは、単体でも使えます（上の Interpreters の表）。
+コマンドラインでプログラムを実行したり、自分のアプリに組み込んで、実行の過程（トレース）を
+1ステップずつ受け取ったりできます。
