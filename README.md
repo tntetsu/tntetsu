@@ -24,6 +24,7 @@ or embed one in your own app and get the execution trace, step by step.
 |---|---|---|
 | JavaScript | [JSInterpreter](https://tntetsu.github.io/JSInterpreter/) | [tntetsu/JSInterpreter](https://github.com/tntetsu/JSInterpreter) |
 | Python | [py-interpreter (example)](https://tntetsu.github.io/PyVisualizer/lib/example.html) | [Docs](https://github.com/tntetsu/PyVisualizer/blob/main/docs/library.en.md) · [tntetsu/PyVisualizer](https://github.com/tntetsu/PyVisualizer) |
+| Java | [java-interpreter (example)](https://tntetsu.github.io/JavaVisualizer/lib/example.html) | [Docs](https://github.com/tntetsu/JavaVisualizer/blob/main/docs/library.en.md) · [tntetsu/JavaVisualizer](https://github.com/tntetsu/JavaVisualizer) |
 
 ## Articles
 
