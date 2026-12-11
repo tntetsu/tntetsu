@@ -17,12 +17,13 @@ Everything runs in the browser; nothing to install.
 
 ## Interpreters
 
-The interpreter inside a Visualizer, usable on its own: run a program from the command line,
-or embed it in your own app and get the execution trace, step by step.
+The interpreters inside the Visualizers, usable on their own: run a program from the command line,
+or embed one in your own app and get the execution trace, step by step.
 
 | Language | Try it | Source |
 |---|---|---|
 | JavaScript | [JSInterpreter](https://tntetsu.github.io/JSInterpreter/) | [tntetsu/JSInterpreter](https://github.com/tntetsu/JSInterpreter) |
+| Python | [py-interpreter (example)](https://tntetsu.github.io/PyVisualizer/lib/example.html) | [Docs](https://github.com/tntetsu/PyVisualizer/blob/main/docs/library.en.md) · [tntetsu/PyVisualizer](https://github.com/tntetsu/PyVisualizer) |
 
 ## Articles
 
