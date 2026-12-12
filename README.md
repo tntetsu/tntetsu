@@ -26,6 +26,8 @@ or embed one in your own app and get the execution trace, step by step.
 | Python | [py-interpreter (example)](https://tntetsu.github.io/PyVisualizer/lib/example.html) | [Docs](https://github.com/tntetsu/PyVisualizer/blob/main/docs/library.en.md) · [tntetsu/PyVisualizer](https://github.com/tntetsu/PyVisualizer) |
 | Java | [java-interpreter (example)](https://tntetsu.github.io/JavaVisualizer/lib/example.html) | [Docs](https://github.com/tntetsu/JavaVisualizer/blob/main/docs/library.en.md) · [tntetsu/JavaVisualizer](https://github.com/tntetsu/JavaVisualizer) |
 | C / C++ | [c-interpreter / cpp-interpreter (example)](https://tntetsu.github.io/CppVisualizer/lib/example.html) | [Docs](https://github.com/tntetsu/CppVisualizer/blob/main/docs/library.en.md) · [tntetsu/CppVisualizer](https://github.com/tntetsu/CppVisualizer) |
+| Go | [go-interpreter (example)](https://tntetsu.github.io/GoVisualizer/lib/example.html) | [Docs](https://github.com/tntetsu/GoVisualizer/blob/main/docs/library.en.md) · [tntetsu/GoVisualizer](https://github.com/tntetsu/GoVisualizer) |
+| Rust | [rs-interpreter (example)](https://tntetsu.github.io/RsVisualizer/lib/example.html) | [Docs](https://github.com/tntetsu/RsVisualizer/blob/main/lib/library.en.md) · [tntetsu/RsVisualizer](https://github.com/tntetsu/RsVisualizer) |
 
 ## Articles
 
