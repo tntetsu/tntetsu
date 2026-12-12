@@ -13,7 +13,7 @@ Everything runs in the browser; nothing to install.
 | Java | [JavaVisualizer](https://tntetsu.github.io/JavaVisualizer/) | [tntetsu/JavaVisualizer](https://github.com/tntetsu/JavaVisualizer) |
 | C / C++ | [CppVisualizer](https://tntetsu.github.io/CppVisualizer/) | [tntetsu/CppVisualizer](https://github.com/tntetsu/CppVisualizer) |
 | Go | [GoVisualizer](https://tntetsu.github.io/GoVisualizer/) | [tntetsu/GoVisualizer](https://github.com/tntetsu/GoVisualizer) |
-| Rust | [RsVisualizer](https://tntetsu.github.io/RsVisualizer/) | — |
+| Rust | [RsVisualizer](https://tntetsu.github.io/RsVisualizer/) | [tntetsu/RsVisualizer](https://github.com/tntetsu/RsVisualizer) (built site) |
 
 ## Interpreters
 
